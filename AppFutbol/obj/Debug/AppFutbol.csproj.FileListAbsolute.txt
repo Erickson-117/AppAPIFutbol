@@ -1,0 +1,14 @@
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppFutbol\AppFutbol\bin\Debug\AppFutbol.exe.config
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppFutbol\AppFutbol\bin\Debug\AppFutbol.exe
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppFutbol\AppFutbol\bin\Debug\AppFutbol.pdb
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppFutbol\AppFutbol\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppFutbol\AppFutbol\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppFutbol\AppFutbol\obj\Debug\AppFutbol.csproj.AssemblyReference.cache
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppFutbol\AppFutbol\obj\Debug\AppFutbol.Form1.resources
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppFutbol\AppFutbol\obj\Debug\AppFutbol.Properties.Resources.resources
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppFutbol\AppFutbol\obj\Debug\AppFutbol.csproj.GenerateResource.cache
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppFutbol\AppFutbol\obj\Debug\AppFutbol.csproj.CoreCompileInputs.cache
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppFutbol\AppFutbol\obj\Debug\AppFutbol.csproj.Up2Date
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppFutbol\AppFutbol\obj\Debug\AppFutbol.exe
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppFutbol\AppFutbol\obj\Debug\AppFutbol.pdb
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppFutbol\AppFutbol\obj\Debug\AppFutbol.exe.config
